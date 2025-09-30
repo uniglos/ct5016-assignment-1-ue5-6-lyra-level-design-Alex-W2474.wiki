@@ -2,4 +2,4 @@ This is the mood board for my level, I plan for it to be beach themed, with dock
 
 For this, I have create a simple layout for my map, I will later make a sketch version, so the difference between corridors and stairs are better shown
 
-<img width="1831" height="1027" alt="image" src="https://github.com/user-attachments/assets/e18b6149-31c1-4dcb-bc59-128f5d4bfbde" />
+<img width="1920" height="1076" alt="image" src="https://github.com/user-attachments/assets/e1da9a75-07fe-4f99-8247-5fc72901e37b" />
