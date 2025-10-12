@@ -1,0 +1,3 @@
+This is the first iteration of a sketch of my map, since the stairs and corridors are now shown, its easier to tell which one goes up to red spawn and which one continues to go straight to the subway, the buildings with the x are ones that are more background buildings and players cant do anything with them, not even get ontop of them
+
+<img width="2042" height="1144" alt="image" src="https://github.com/user-attachments/assets/213d39f9-140a-49ba-91e5-2d32b0c516be" />
