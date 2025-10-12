@@ -1,3 +1,3 @@
-This is the mood board for my level, I plan for it to be beach themed, with docks and suburban housing / shacks and gift shops, along with a subway station at the back of the map
+This is the mood board for my level, I plan for it to be beach themed, with docks and suburban housing / shacks and gift shops, along with a subway station at the back of the map, along with a giant sandcastle to help this map look more unique and players can know where they are
 
 <img width="1831" height="1027" alt="image" src="https://github.com/user-attachments/assets/e2dcc1e7-8f89-4c2c-883e-b7810d035f71" />
