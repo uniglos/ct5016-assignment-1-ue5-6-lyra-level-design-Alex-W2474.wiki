@@ -1,0 +1,1 @@
+Most of my feedback said to add cover, so I added more cover by the beach and a bit of cover on top, and got rid of one of the health packs where there is that cover so camping there wouldn't be as easy as it could be, I also added a yellow grid texture for the sandcastle as well as some decals
